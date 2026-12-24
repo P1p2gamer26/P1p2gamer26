@@ -501,10 +501,10 @@ async function headerCard(theme, cfg) {
   const W = FULL;
   const H = 420;
   const photoPath = cfg.photo || 'profile/assets/photo.png';
-  const { cols: pcols, rows: prows, grid } = await portraitLevels(photoPath, 52);
+  const { cols: pcols, rows: prows, grid } = await portraitLevels(photoPath, 72);
 
-  const cell = 312 / 52;
-  const pad = 1;
+  const cell = 312 / 72;
+  const pad = 0.67;
   const px = 40;
   const py = 15;
   const rx = 1.1;
