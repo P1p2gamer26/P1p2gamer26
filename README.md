@@ -8,7 +8,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 16 herramientas" width="100%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Estadísticas — 1398 commits, 67 PRs, 4 issues, 5 estrellas, 23 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Lenguajes — JavaScript 90.8%, Python 5.1%, Java 1.8%, TypeScript 1.5%, otros 0.7%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Estadísticas — 1398 commits, 67 PRs, 4 issues, 5 estrellas, 37 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Lenguajes — JavaScript 83.4%, Python 11.6%, Java 1.6%, TypeScript 1.4%, otros 2.0%" width="49%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="1494 contribuciones en el último año; racha actual 1 días, más larga 7 días" width="100%"></picture>
