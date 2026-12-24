@@ -1,18 +1,108 @@
-{"username":"P1p2gamer26","name":"JULIAN","fullName":"Julian Felipe Africano","role":"Software Developer & AI · Ing. de Sistemas, Javeriana","location":"Colombia","photo":"profile/assets/photo.png","portrait":"tonos",
-"about":[
-{"message":"feat: SysteFarma, plataforma normativa para droguerías","date":""},
-{"message":"feat: PWA de asistencia offline, en uso diario en un colegio","date":""},
-{"message":"feat: monitor de Programación Avanzada","date":""},
-{"message":"init: Ingeniería de Sistemas, Pontificia Universidad Javeriana","date":"2022"}],
-"stack":["Java","Python","Kotlin","Spring Boot","Django","React","Jetpack Compose","Docker","PostgreSQL","MySQL","Git","GitHub Actions","scikit-learn","pandas","Hugging Face","JavaScript"],
-"projects":[
-{"name":"flowlytics","description":"Analítica de video para tiendas físicas: aforo, filas, mapa de calor y rutas sobre cámaras en vivo","language":"Python","url":"https://github.com/P1p2gamer26/flowlytics"},
-{"name":"CODEFEST_2026-1","description":"Recuperación de información con búsqueda vectorial multicapa, FAISS y tres encoders en cascada","language":"Python","url":"https://github.com/P1p2gamer26/CODEFEST_2026-1"},
-{"name":"payment-guard","description":"Agente que decide qué facturas pagar con reglas en código y explica cada decisión","language":"Python","url":"https://github.com/P1p2gamer26/payment-guard"},
-{"name":"radar-30x","description":"EstelarIA: qué temas de IA despegan en redes, por qué funcionan y cómo adaptarlos","language":"JavaScript","url":"https://github.com/P1p2gamer26/radar-30x"}],
-"links":[
-{"key":"github","label":"GitHub","url":"https://github.com/P1p2gamer26"},
-{"key":"linkedin","label":"LinkedIn","url":"https://www.linkedin.com/in/julian-felipe-africano-44b84b281/"},
-{"key":"portafolio","label":"Portafolio","url":"https://P1p2gamer26.github.io/julianafricano/"},
-{"key":"email","label":"Email","url":"mailto:julianafricano@gmail.com"},
-{"key":"instagram","label":"Instagram","url":"https://instagram.com/julianafricano"}]}
+{
+ "username": "P1p2gamer26",
+ "name": "JULIAN",
+ "fullName": "Julian Felipe Africano",
+ "role": "Software Developer & AI · Ing. de Sistemas, Javeriana",
+ "location": "Colombia",
+ "photo": "profile/assets/photo.png",
+ "portrait": "tonos",
+ "about": [
+  {
+   "message": "feat: SysteFarma, plataforma normativa para droguerías",
+   "date": ""
+  },
+  {
+   "message": "feat: PWA de asistencia offline, en uso diario en un colegio",
+   "date": ""
+  },
+  {
+   "message": "feat: monitor de Programación Avanzada",
+   "date": ""
+  },
+  {
+   "message": "init: Ingeniería de Sistemas, Pontificia Universidad Javeriana",
+   "date": "2022"
+  }
+ ],
+ "stack": [
+  "Java",
+  "Python",
+  "Kotlin",
+  "Spring Boot",
+  "Django",
+  "React",
+  "Jetpack Compose",
+  "Docker",
+  "PostgreSQL",
+  "MySQL",
+  "Git",
+  "GitHub Actions",
+  "scikit-learn",
+  "pandas",
+  "Hugging Face",
+  "JavaScript"
+ ],
+ "projects": [
+  {
+   "name": "SysteFarma",
+   "description": "Plataforma de cumplimiento normativo para droguerías en Colombia, con despliegue automatizado a producción",
+   "language": "Django · PostgreSQL · privado"
+  },
+  {
+   "name": "Asistencia escolar",
+   "description": "PWA offline-first en uso diario en un colegio: registro sin conexión, portal de acudientes y reportes",
+   "language": "React · Spring Boot · privado"
+  },
+  {
+   "name": "flowlytics",
+   "description": "Analítica de video para tiendas físicas: aforo, filas, mapa de calor y rutas sobre cámaras en vivo",
+   "language": "Python",
+   "url": "https://github.com/P1p2gamer26/flowlytics"
+  },
+  {
+   "name": "CODEFEST_2026-1",
+   "description": "Recuperación de información con búsqueda vectorial multicapa, FAISS y tres encoders en cascada",
+   "language": "Python",
+   "url": "https://github.com/P1p2gamer26/CODEFEST_2026-1"
+  },
+  {
+   "name": "payment-guard",
+   "description": "Agente que decide qué facturas pagar con reglas en código y explica cada decisión",
+   "language": "Python",
+   "url": "https://github.com/P1p2gamer26/payment-guard"
+  },
+  {
+   "name": "radar-30x",
+   "description": "EstelarIA: qué temas de IA despegan en redes, por qué funcionan y cómo adaptarlos",
+   "language": "JavaScript",
+   "url": "https://github.com/P1p2gamer26/radar-30x"
+  }
+ ],
+ "links": [
+  {
+   "key": "github",
+   "label": "GitHub",
+   "url": "https://github.com/P1p2gamer26"
+  },
+  {
+   "key": "linkedin",
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/julian-felipe-africano-44b84b281/"
+  },
+  {
+   "key": "portafolio",
+   "label": "Portafolio",
+   "url": "https://P1p2gamer26.github.io/julianafricano/"
+  },
+  {
+   "key": "email",
+   "label": "Email",
+   "url": "mailto:julianafricano@gmail.com"
+  },
+  {
+   "key": "instagram",
+   "label": "Instagram",
+   "url": "https://instagram.com/julianafricano"
+  }
+ ]
+}
