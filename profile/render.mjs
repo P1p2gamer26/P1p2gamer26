@@ -522,12 +522,12 @@ async function headerCard(theme, cfg) {
   }
 
   // name pixel font
-  const name = String(cfg.name || cfg.fullName || 'USER').slice(0, 8).toUpperCase();
+  const name = String(cfg.name || cfg.fullName || 'USER').slice(0, 12).toUpperCase();
   const glyphCols = name.length * 6 - 1;
   const avail = W - 440 - 40;
   const ncell = Math.min(18, Math.floor(avail / glyphCols));
   const nx = 440;
-  const ny = 100;
+  const ny = 92;
   const squareSize = ncell - 2.2;
   const nRx = 2.2;
   const rand = rng('graph:' + (cfg.username || name));
@@ -560,8 +560,9 @@ async function headerCard(theme, cfg) {
   // role and location
   const role = cut(cfg.role || '', 780, 22);
   const location = String(cfg.location || '');
-  body += txt(440, 288, role, { size: 22, fill: theme.text, cls: 'fade', delay: 2900 });
-  body += txt(440, 322, location, { size: 17, fill: theme.muted, cls: 'fade', delay: 3050 });
+  body += txt(440, 244, cfg.fullName || '', { size: 34, fill: theme.text, weight: 700, cls: 'fade', delay: 2700 });
+  body += txt(440, 294, role, { size: 22, fill: theme.text, cls: 'fade', delay: 2900 });
+  body += txt(440, 328, location, { size: 17, fill: theme.muted, cls: 'fade', delay: 3050 });
 
   const css = animCss(D) +
     `.noise{animation:noise ${D}s linear infinite}` +
@@ -574,7 +575,7 @@ async function headerCard(theme, cfg) {
     theme,
     body,
     css,
-    label: `${name} — ${role}, ${location}`,
+    label: `${cfg.fullName} (${name}) — ${role}, ${location}`,
   };
 }
 
