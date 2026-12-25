@@ -11,7 +11,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Estadísticas — 1401 commits, 67 PRs, 4 issues, 5 estrellas, 37 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Lenguajes — JavaScript 83.3%, Python 11.7%, Java 1.6%, TypeScript 1.4%, otros 2.0%" width="49%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="3284 contribuciones en el último año; racha actual 24 días, más larga 24 días" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="3301 contribuciones en el último año; racha actual 26 días, más larga 26 días" width="100%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Proyectos" width="100%"></picture>
